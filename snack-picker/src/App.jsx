@@ -1,10 +1,11 @@
 import { useState } from "react";
 import { SNACKS } from "./data";
+import SnackCard from "./components/SnackCard";
 
 export default function App() {
   const [selectedSnack, setSelectedSnack] = useState(null);
 
-  function handleSelect(snack) {
+  function handleSnack(snack) {
     setSelectedSnack(snack);
     console.log(snack);
   }
@@ -19,7 +20,7 @@ export default function App() {
             key={snack.id}
             snack={snack}
             isSelected={selectedSnack?.id === snack.id}
-            onSelect={handleSelect}
+            onSelect={handleSnack}
           />
         ))}
         {/* map() ფუნქციის დახმარებით SNACKS მასივში არსებული ყველა სნექი გამოიტანოს ეკრანზე
@@ -27,13 +28,13 @@ export default function App() {
         არ დაგავიწყდეთ key პარამეტრი რომელიც snack.id-ს ტოლი იქნება რადგან id უნიკალურია */}
       </div>
 
-      {selectedSnack ? (
+      {!selectedSnack ? (
+        <p>Pick a snack!</p>
+      ) : (
         <p>
           You picked {selectedSnack.emoji} {selectedSnack.name} —{" "}
           {selectedSnack.price} ₾
         </p>
-      ) : (
-        <p>Pick a snack!</p>
       )}
     </main>
   );
