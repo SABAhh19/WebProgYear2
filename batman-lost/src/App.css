@@ -1,0 +1,25 @@
+.street {
+  position: relative;
+  height: 360px;
+}
+
+.batman {
+  position: absolute;
+  width: 72px;
+  transition: left 0.3s, top 0.3s;
+}
+.dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: #f5c518;
+}
+.house {
+  position: absolute;
+  width: 90px;
+  margin-left: -45px;
+  margin-top: -80px;
+}

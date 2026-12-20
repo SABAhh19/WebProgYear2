@@ -1,0 +1,40 @@
+.app {
+  max-width: 480px;
+  margin: 48px auto;
+  padding: 0 24px 48px;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 36px;
+  color: #e23636;
+}
+
+.spiderman-image {
+  width: min(100%, 280px);
+  height: auto;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.message {
+  margin: 0 0 20px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #f4f7fb;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 999px;
+  background: #e23636;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #b91c1c;
+}
